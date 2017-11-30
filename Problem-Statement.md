@@ -4,3 +4,5 @@ As such, it has become increasingly important to reduce the time taken for the f
 * initial startup of the REPL
 * restart of CMR services (or removal of their blocking behaviour)
 * reloading of code
+
+Benefits of these changes will be a vastly improved CMR developer efficiency, with hours per week spent in REPL restarts and code/service reloading reduced to mere minutes per week.
