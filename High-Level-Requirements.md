@@ -1,3 +1,2 @@
-* Needs to start/load quickly
-* Needs to support fast reloading of code, after changes
-* Cannot change or impact existing CMR dev-system at all
+[This page has been moved](../../tree/master/resources/docs/0020-high-level-requirements.md).
+
